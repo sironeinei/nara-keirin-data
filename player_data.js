@@ -1,5 +1,5 @@
 const importedData = {
-  "updatedAt": "2026/11/29 10:57:09",
+  "updatedAt": "2026/11/30 02:36:23",
   "players": [
     {
       "name": "三谷将太",
@@ -31,16 +31,16 @@ const importedData = {
       "kyuhanHistDate": "2021/07/01",
       "nextKyuhan": "Ｓ級１班",
       "profileCurrentRank": "Ｓ級１班",
-      "totalWins": 331,
+      "totalWins": 332,
       "currentRace": [
-        "奈良Ｆ１ 11/29\nＳ級初特選/12R（-着）",
-        "ｰ",
+        "奈良Ｆ１ 11/29\nＳ級初特選/12R（1着）",
+        "奈良Ｆ１ 11/30\nＳ級準決勝/12R（-着）",
         "ｰ",
         "ｰ",
         "ｰ",
         "ｰ"
       ],
-      "totalWinsNumeric": 331,
+      "totalWinsNumeric": 332,
       "failed": false
     },
     {
@@ -264,7 +264,7 @@ const importedData = {
       "profileCurrentRank": "Ａ級１班",
       "totalWins": 198,
       "currentRace": [
-        "ｰ",
+        "岐阜Ｆ２ 11/30\nＡ級初特選/7R（-着）",
         "ｰ",
         "ｰ",
         "ｰ",
@@ -283,16 +283,16 @@ const importedData = {
       "kyuhanHistDate": "2024/01/01",
       "nextKyuhan": "Ａ級１班",
       "profileCurrentRank": "Ａ級２班",
-      "totalWins": 170,
+      "totalWins": 171,
       "currentRace": [
-        "奈良Ｆ１ 11/29\nＡ級予選/4R（-着）",
-        "ｰ",
+        "奈良Ｆ１ 11/29\nＡ級予選/4R（1着）",
+        "奈良Ｆ１ 11/30\nＡ級準決勝/5R（-着）",
         "ｰ",
         "ｰ",
         "ｰ",
         "ｰ"
       ],
-      "totalWinsNumeric": 170,
+      "totalWinsNumeric": 171,
       "failed": false
     },
     {
@@ -304,16 +304,16 @@ const importedData = {
       "kyuhanHistDate": "2024/01/01",
       "nextKyuhan": "Ｓ級２班",
       "profileCurrentRank": "Ｓ級２班",
-      "totalWins": 180,
+      "totalWins": 181,
       "currentRace": [
-        "奈良Ｆ１ 11/29\nＳ級予選/8R（-着）",
-        "ｰ",
+        "奈良Ｆ１ 11/29\nＳ級予選/8R（1着）",
+        "奈良Ｆ１ 11/30\nＳ級準決勝/10R（-着）",
         "ｰ",
         "ｰ",
         "ｰ",
         "ｰ"
       ],
-      "totalWinsNumeric": 180,
+      "totalWinsNumeric": 181,
       "failed": false
     },
     {
@@ -411,7 +411,7 @@ const importedData = {
       "profileCurrentRank": "Ａ級１班",
       "totalWins": 131,
       "currentRace": [
-        "ｰ",
+        "岐阜Ｆ２ 11/30\nＡ級予選/4R（-着）",
         "ｰ",
         "ｰ",
         "ｰ",
@@ -453,8 +453,8 @@ const importedData = {
       "profileCurrentRank": "Ｓ級２班",
       "totalWins": 88,
       "currentRace": [
-        "奈良Ｆ１ 11/29\nＳ級予選/6R（-着）",
-        "ｰ",
+        "奈良Ｆ１ 11/29\nＳ級予選/6R（7着）",
+        "奈良Ｆ１ 11/30\nＳ級一般/6R（-着）",
         "ｰ",
         "ｰ",
         "ｰ",
@@ -600,9 +600,9 @@ const importedData = {
       "profileCurrentRank": "Ａ級３班",
       "totalWins": 253,
       "currentRace": [
-        "佐世Ｆ２ 11/27\nＡ級チ予選/6R（2着）",
-        "佐世Ｆ２ 11/28\nＡ級チ準決/5R（3着）",
-        "佐世Ｆ２ 11/29\nＡ級チ決勝/7R（-着）",
+        "ｰ",
+        "ｰ",
+        "ｰ",
         "ｰ",
         "ｰ",
         "ｰ"
@@ -663,7 +663,7 @@ const importedData = {
       "profileCurrentRank": "Ｌ級１班",
       "totalWins": 0,
       "currentRace": [
-        "ｰ",
+        "豊橋Ｆ２ 11/30\nＬ級ガ予１/7R（-着）",
         "ｰ",
         "ｰ",
         "ｰ",
