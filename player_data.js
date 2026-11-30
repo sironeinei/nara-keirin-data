@@ -1,5 +1,5 @@
 const importedData = {
-  "updatedAt": "2026/11/30 02:36:23",
+  "updatedAt": "2026/11/30 11:35:44",
   "players": [
     {
       "name": "三谷将太",
@@ -663,7 +663,7 @@ const importedData = {
       "profileCurrentRank": "Ｌ級１班",
       "totalWins": 0,
       "currentRace": [
-        "豊橋Ｆ２ 11/30\nＬ級ガ予１/7R（-着）",
+        "豊橋Ｆ２ 11/30\nＬ級ガ予１/7R（5着）",
         "ｰ",
         "ｰ",
         "ｰ",
