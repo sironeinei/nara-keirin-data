@@ -1,5 +1,5 @@
 const importedData = {
-  "updatedAt": "2026/12/02 15:45:25",
+  "updatedAt": "2026/12/03 20:11:13",
   "players": [
     {
       "name": "三谷将太",
@@ -54,8 +54,8 @@ const importedData = {
       "profileCurrentRank": "Ｓ級１班",
       "totalWins": 347,
       "currentRace": [
-        "別府Ｇ３ 12/03\nＳ級一予選/9R（-着）",
-        "ｰ",
+        "別府Ｇ３ 12/03\nＳ級一予選/9R（4着）",
+        "別府Ｇ３ 12/04\nＳ級二予選/10R（-着）",
         "ｰ",
         "ｰ",
         "ｰ",
@@ -96,8 +96,8 @@ const importedData = {
       "profileCurrentRank": "Ｓ級２班",
       "totalWins": 270,
       "currentRace": [
-        "別府Ｇ３ 12/03\nＳ級一予選/7R（-着）",
-        "ｰ",
+        "別府Ｇ３ 12/03\nＳ級一予選/7R（3着）",
+        "別府Ｇ３ 12/04\nＳ級二予選/10R（-着）",
         "ｰ",
         "ｰ",
         "ｰ",
@@ -117,7 +117,7 @@ const importedData = {
       "profileCurrentRank": "Ｓ級２班",
       "totalWins": 334,
       "currentRace": [
-        "ｰ",
+        "西武Ｆ１ 12/04\nＳ級予選/11R（-着）",
         "ｰ",
         "ｰ",
         "ｰ",
@@ -159,8 +159,8 @@ const importedData = {
       "profileCurrentRank": "Ｓ級２班",
       "totalWins": 223,
       "currentRace": [
-        "別府Ｇ３ 12/03\nＳ級一予選/11R（-着）",
-        "ｰ",
+        "別府Ｇ３ 12/03\nＳ級一予選/11R（7着）",
+        "別府Ｇ３ 12/04\nＳ級選抜/4R（-着）",
         "ｰ",
         "ｰ",
         "ｰ",
@@ -180,8 +180,8 @@ const importedData = {
       "profileCurrentRank": "Ｓ級２班",
       "totalWins": 208,
       "currentRace": [
-        "別府Ｇ３ 12/03\nＳ級一予選/4R（-着）",
-        "ｰ",
+        "別府Ｇ３ 12/03\nＳ級一予選/4R（5着）",
+        "別府Ｇ３ 12/04\nＳ級二予選/7R（-着）",
         "ｰ",
         "ｰ",
         "ｰ",
@@ -201,7 +201,7 @@ const importedData = {
       "profileCurrentRank": "Ｓ級２班",
       "totalWins": 218,
       "currentRace": [
-        "小田Ｆ１ 12/01\nＳ級予選/7R（7着）",
+        "ｰ",
         "ｰ",
         "ｰ",
         "ｰ",
@@ -243,8 +243,8 @@ const importedData = {
       "profileCurrentRank": "Ａ級１班",
       "totalWins": 210,
       "currentRace": [
-        "小田Ｆ１ 12/01\nＡ級初特選/5R（4着）",
-        "小田Ｆ１ 12/02\nＡ級準決勝/4R（4着）",
+        "ｰ",
+        "ｰ",
         "ｰ",
         "ｰ",
         "ｰ",
@@ -264,9 +264,9 @@ const importedData = {
       "profileCurrentRank": "Ａ級１班",
       "totalWins": 199,
       "currentRace": [
-        "岐阜Ｆ２ 11/30\nＡ級初特選/7R（1着）",
-        "岐阜Ｆ２ 12/01\nＡ級準決勝/6R（5着）",
-        "岐阜Ｆ２ 12/02\nＡ級特選/5R（-着）",
+        "ｰ",
+        "ｰ",
+        "ｰ",
         "ｰ",
         "ｰ",
         "ｰ"
@@ -411,9 +411,9 @@ const importedData = {
       "profileCurrentRank": "Ａ級１班",
       "totalWins": 131,
       "currentRace": [
-        "岐阜Ｆ２ 11/30\nＡ級予選/4R（2着）",
-        "岐阜Ｆ２ 12/01\nＡ級準決勝/7R（7着）",
-        "岐阜Ｆ２ 12/02\nＡ級特選/4R（-着）",
+        "ｰ",
+        "ｰ",
+        "ｰ",
         "ｰ",
         "ｰ",
         "ｰ"
@@ -537,7 +537,7 @@ const importedData = {
       "profileCurrentRank": "Ａ級３班",
       "totalWins": 318,
       "currentRace": [
-        "ｰ",
+        "前橋Ｆ２ 12/03\nＡ級チ予選/7R（-着）",
         "ｰ",
         "ｰ",
         "ｰ",
@@ -579,7 +579,7 @@ const importedData = {
       "profileCurrentRank": "Ａ級３班",
       "totalWins": 42,
       "currentRace": [
-        "ｰ",
+        "前橋Ｆ２ 12/03\nＡ級チ予選/5R（-着）",
         "ｰ",
         "ｰ",
         "ｰ",
