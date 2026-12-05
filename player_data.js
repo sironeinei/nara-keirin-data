@@ -1,5 +1,5 @@
 const importedData = {
-  "updatedAt": "2026/12/04 19:35:47",
+  "updatedAt": "2026/12/05 11:51:05",
   "players": [
     {
       "name": "三谷将太",
@@ -117,8 +117,8 @@ const importedData = {
       "profileCurrentRank": "Ｓ級２班",
       "totalWins": 334,
       "currentRace": [
-        "西武Ｆ１ 12/04\nＳ級予選/11R（-着）",
-        "ｰ",
+        "西武Ｆ１ 12/04\nＳ級予選/11R（7着）",
+        "西武Ｆ１ 12/05\nＳ級一般/7R（-着）",
         "ｰ",
         "ｰ",
         "ｰ",
@@ -580,8 +580,8 @@ const importedData = {
       "totalWins": 42,
       "currentRace": [
         "前橋Ｆ２ 12/03\nＡ級チ予選/5R（5着）",
-        "前橋Ｆ２ 12/04\nＡ級チ選抜/4R（-着）",
-        "ｰ",
+        "前橋Ｆ２ 12/04\nＡ級チ選抜/4R（4着）",
+        "前橋Ｆ２ 12/05\nＡ級チ一般/1R（-着）",
         "ｰ",
         "ｰ",
         "ｰ"
