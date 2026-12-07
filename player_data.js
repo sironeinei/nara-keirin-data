@@ -1,5 +1,5 @@
 const importedData = {
-  "updatedAt": "2026/12/07 11:24:25",
+  "updatedAt": "2026/12/08 07:41:58",
   "players": [
     {
       "name": "三谷将太",
@@ -222,9 +222,9 @@ const importedData = {
       "profileCurrentRank": "Ａ級１班",
       "totalWins": 267,
       "currentRace": [
-        "和歌Ｆ１ 12/05\nＡ級予選/3R（5着）",
-        "和歌Ｆ１ 12/06\nＡ級一般/1R（1着）",
-        "和歌Ｆ１ 12/07\nＡ級特選/4R（-着）",
+        "ｰ",
+        "ｰ",
+        "ｰ",
         "ｰ",
         "ｰ",
         "ｰ"
@@ -285,8 +285,8 @@ const importedData = {
       "profileCurrentRank": "Ａ級２班",
       "totalWins": 171,
       "currentRace": [
-        "小倉Ｆ１ 12/07\nＡ級予選/1R（-着）",
-        "ｰ",
+        "小倉Ｆ１ 12/07\nＡ級予選/1R（6着）",
+        "小倉Ｆ１ 12/08\nＡ級一般/2R（-着）",
         "ｰ",
         "ｰ",
         "ｰ",
@@ -306,8 +306,8 @@ const importedData = {
       "profileCurrentRank": "Ｓ級２班",
       "totalWins": 181,
       "currentRace": [
-        "小倉Ｆ１ 12/07\nＳ級予選/11R（-着）",
-        "ｰ",
+        "小倉Ｆ１ 12/07\nＳ級予選/11R（3着）",
+        "小倉Ｆ１ 12/08\nＳ級選抜/9R（-着）",
         "ｰ",
         "ｰ",
         "ｰ",
@@ -451,16 +451,16 @@ const importedData = {
       "kyuhanHistDate": "2025/07/01",
       "nextKyuhan": "Ｓ級２班",
       "profileCurrentRank": "Ｓ級２班",
-      "totalWins": 89,
+      "totalWins": 90,
       "currentRace": [
-        "小倉Ｆ１ 12/07\nＳ級予選/10R（-着）",
-        "ｰ",
+        "小倉Ｆ１ 12/07\nＳ級予選/10R（1着）",
+        "小倉Ｆ１ 12/08\nＳ級準決勝/12R（-着）",
         "ｰ",
         "ｰ",
         "ｰ",
         "ｰ"
       ],
-      "totalWinsNumeric": 89,
+      "totalWinsNumeric": 90,
       "failed": false
     },
     {
@@ -517,8 +517,8 @@ const importedData = {
       "totalWins": 292,
       "currentRace": [
         "奈良Ｆ２ 12/06\nＡ級チ予選/2R（3着）",
-        "奈良Ｆ２ 12/07\nＡ級チ準決/3R（-着）",
-        "ｰ",
+        "奈良Ｆ２ 12/07\nＡ級チ準決/3R（6着）",
+        "奈良Ｆ２ 12/08\nＡ級チ選抜/3R（-着）",
         "ｰ",
         "ｰ",
         "ｰ"
@@ -601,8 +601,8 @@ const importedData = {
       "totalWins": 253,
       "currentRace": [
         "岐阜Ｆ２ 12/06\nＡ級チ予選/4R（5着）",
-        "岐阜Ｆ２ 12/07\nＡ級チ一般/1R（-着）",
-        "ｰ",
+        "岐阜Ｆ２ 12/07\nＡ級チ一般/1R（2着）",
+        "岐阜Ｆ２ 12/08\nＡ級チ一般/1R（-着）",
         "ｰ",
         "ｰ",
         "ｰ"
@@ -643,8 +643,8 @@ const importedData = {
       "totalWins": 43,
       "currentRace": [
         "岐阜Ｆ２ 12/06\nＡ級特予選/5R（2着）",
-        "岐阜Ｆ２ 12/07\nＡ級準決勝/9R（-着）",
-        "ｰ",
+        "岐阜Ｆ２ 12/07\nＡ級準決勝/9R（4着）",
+        "岐阜Ｆ２ 12/08\nＡ級特選/7R（-着）",
         "ｰ",
         "ｰ",
         "ｰ"
