@@ -1,5 +1,5 @@
 const importedData = {
-  "updatedAt": "2026/12/08 07:41:58",
+  "updatedAt": "2026/12/09 06:16:35",
   "players": [
     {
       "name": "三谷将太",
@@ -286,8 +286,8 @@ const importedData = {
       "totalWins": 171,
       "currentRace": [
         "小倉Ｆ１ 12/07\nＡ級予選/1R（6着）",
-        "小倉Ｆ１ 12/08\nＡ級一般/2R（-着）",
-        "ｰ",
+        "小倉Ｆ１ 12/08\nＡ級一般/2R（5着）",
+        "小倉Ｆ１ 12/09\nＡ級一般/1R（-着）",
         "ｰ",
         "ｰ",
         "ｰ"
@@ -307,8 +307,8 @@ const importedData = {
       "totalWins": 181,
       "currentRace": [
         "小倉Ｆ１ 12/07\nＳ級予選/11R（3着）",
-        "小倉Ｆ１ 12/08\nＳ級選抜/9R（-着）",
-        "ｰ",
+        "小倉Ｆ１ 12/08\nＳ級選抜/9R（4着）",
+        "小倉Ｆ１ 12/09\nＳ級特選/8R（-着）",
         "ｰ",
         "ｰ",
         "ｰ"
@@ -454,8 +454,8 @@ const importedData = {
       "totalWins": 90,
       "currentRace": [
         "小倉Ｆ１ 12/07\nＳ級予選/10R（1着）",
-        "小倉Ｆ１ 12/08\nＳ級準決勝/12R（-着）",
-        "ｰ",
+        "小倉Ｆ１ 12/08\nＳ級準決勝/12R（6着）",
+        "小倉Ｆ１ 12/09\nＳ級特選/8R（-着）",
         "ｰ",
         "ｰ",
         "ｰ"
@@ -516,9 +516,9 @@ const importedData = {
       "profileCurrentRank": "Ａ級３班",
       "totalWins": 292,
       "currentRace": [
-        "奈良Ｆ２ 12/06\nＡ級チ予選/2R（3着）",
-        "奈良Ｆ２ 12/07\nＡ級チ準決/3R（6着）",
-        "奈良Ｆ２ 12/08\nＡ級チ選抜/3R（-着）",
+        "ｰ",
+        "ｰ",
+        "ｰ",
         "ｰ",
         "ｰ",
         "ｰ"
@@ -598,16 +598,16 @@ const importedData = {
       "kyuhanHistDate": "2024/01/01",
       "nextKyuhan": "Ａ級３班",
       "profileCurrentRank": "Ａ級３班",
-      "totalWins": 253,
+      "totalWins": 254,
       "currentRace": [
-        "岐阜Ｆ２ 12/06\nＡ級チ予選/4R（5着）",
-        "岐阜Ｆ２ 12/07\nＡ級チ一般/1R（2着）",
-        "岐阜Ｆ２ 12/08\nＡ級チ一般/1R（-着）",
+        "ｰ",
+        "ｰ",
+        "ｰ",
         "ｰ",
         "ｰ",
         "ｰ"
       ],
-      "totalWinsNumeric": 253,
+      "totalWinsNumeric": 254,
       "failed": false
     },
     {
@@ -642,9 +642,9 @@ const importedData = {
       "profileCurrentRank": "Ａ級２班",
       "totalWins": 43,
       "currentRace": [
-        "岐阜Ｆ２ 12/06\nＡ級特予選/5R（2着）",
-        "岐阜Ｆ２ 12/07\nＡ級準決勝/9R（4着）",
-        "岐阜Ｆ２ 12/08\nＡ級特選/7R（-着）",
+        "ｰ",
+        "ｰ",
+        "ｰ",
         "ｰ",
         "ｰ",
         "ｰ"
