@@ -1,5 +1,5 @@
 const importedData = {
-  "updatedAt": "2026/12/09 06:16:35",
+  "updatedAt": "2026/12/10 08:59:26",
   "players": [
     {
       "name": "三谷将太",
@@ -33,7 +33,7 @@ const importedData = {
       "profileCurrentRank": "Ｓ級１班",
       "totalWins": 333,
       "currentRace": [
-        "ｰ",
+        "佐世Ｇ３ 12/10\nＳ級一予選/8R（-着）",
         "ｰ",
         "ｰ",
         "ｰ",
@@ -201,7 +201,7 @@ const importedData = {
       "profileCurrentRank": "Ｓ級２班",
       "totalWins": 218,
       "currentRace": [
-        "ｰ",
+        "佐世Ｇ３ 12/10\nＳ級一予選/3R（-着）",
         "ｰ",
         "ｰ",
         "ｰ",
@@ -285,9 +285,9 @@ const importedData = {
       "profileCurrentRank": "Ａ級２班",
       "totalWins": 171,
       "currentRace": [
-        "小倉Ｆ１ 12/07\nＡ級予選/1R（6着）",
-        "小倉Ｆ１ 12/08\nＡ級一般/2R（5着）",
-        "小倉Ｆ１ 12/09\nＡ級一般/1R（-着）",
+        "ｰ",
+        "ｰ",
+        "ｰ",
         "ｰ",
         "ｰ",
         "ｰ"
@@ -306,9 +306,9 @@ const importedData = {
       "profileCurrentRank": "Ｓ級２班",
       "totalWins": 181,
       "currentRace": [
-        "小倉Ｆ１ 12/07\nＳ級予選/11R（3着）",
-        "小倉Ｆ１ 12/08\nＳ級選抜/9R（4着）",
-        "小倉Ｆ１ 12/09\nＳ級特選/8R（-着）",
+        "ｰ",
+        "ｰ",
+        "ｰ",
         "ｰ",
         "ｰ",
         "ｰ"
@@ -327,7 +327,7 @@ const importedData = {
       "profileCurrentRank": "Ａ級１班",
       "totalWins": 137,
       "currentRace": [
-        "ｰ",
+        "名古Ｆ２ 12/10\nＡ級初特選/11R（-着）",
         "ｰ",
         "ｰ",
         "ｰ",
@@ -369,7 +369,7 @@ const importedData = {
       "profileCurrentRank": "Ａ級２班",
       "totalWins": 207,
       "currentRace": [
-        "ｰ",
+        "松戸Ｆ１ 12/10\nＡ級予選/2R（-着）",
         "ｰ",
         "ｰ",
         "ｰ",
@@ -453,9 +453,9 @@ const importedData = {
       "profileCurrentRank": "Ｓ級２班",
       "totalWins": 90,
       "currentRace": [
-        "小倉Ｆ１ 12/07\nＳ級予選/10R（1着）",
-        "小倉Ｆ１ 12/08\nＳ級準決勝/12R（6着）",
-        "小倉Ｆ１ 12/09\nＳ級特選/8R（-着）",
+        "ｰ",
+        "ｰ",
+        "ｰ",
         "ｰ",
         "ｰ",
         "ｰ"
@@ -474,7 +474,7 @@ const importedData = {
       "profileCurrentRank": "Ａ級３班",
       "totalWins": 111,
       "currentRace": [
-        "ｰ",
+        "名古Ｆ２ 12/10\nＡ級チ予選/2R（-着）",
         "ｰ",
         "ｰ",
         "ｰ",
