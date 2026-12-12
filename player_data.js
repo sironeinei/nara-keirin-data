@@ -1,5 +1,5 @@
 const importedData = {
-  "updatedAt": "2026/12/11 11:29:30",
+  "updatedAt": "2026/12/12 11:20:57",
   "players": [
     {
       "name": "三谷将太",
@@ -31,16 +31,16 @@ const importedData = {
       "kyuhanHistDate": "2021/07/01",
       "nextKyuhan": "Ｓ級１班",
       "profileCurrentRank": "Ｓ級１班",
-      "totalWins": 333,
+      "totalWins": 334,
       "currentRace": [
         "佐世Ｇ３ 12/10\nＳ級一予選/8R（2着）",
-        "佐世Ｇ３ 12/11\nＳ級二予選/8R（-着）",
-        "ｰ",
+        "佐世Ｇ３ 12/11\nＳ級二予選/8R（1着）",
+        "佐世Ｇ３ 12/12\nＳ級準決勝/11R（-着）",
         "ｰ",
         "ｰ",
         "ｰ"
       ],
-      "totalWinsNumeric": 333,
+      "totalWinsNumeric": 334,
       "failed": false
     },
     {
@@ -202,8 +202,8 @@ const importedData = {
       "totalWins": 218,
       "currentRace": [
         "佐世Ｇ３ 12/10\nＳ級一予選/3R（4着）",
-        "佐世Ｇ３ 12/11\nＳ級二予選/6R（-着）",
-        "ｰ",
+        "佐世Ｇ３ 12/11\nＳ級二予選/6R（9着）",
+        "佐世Ｇ３ 12/12\nＳ級選抜/5R（-着）",
         "ｰ",
         "ｰ",
         "ｰ"
@@ -328,8 +328,8 @@ const importedData = {
       "totalWins": 137,
       "currentRace": [
         "名古Ｆ２ 12/10\nＡ級初特選/11R（3着）",
-        "名古Ｆ２ 12/11\nＡ級準決勝/10R（-着）",
-        "ｰ",
+        "名古Ｆ２ 12/11\nＡ級準決勝/10R（2着）",
+        "名古Ｆ２ 12/12\nＡ級決勝/11R（-着）",
         "ｰ",
         "ｰ",
         "ｰ"
@@ -370,8 +370,8 @@ const importedData = {
       "totalWins": 207,
       "currentRace": [
         "松戸Ｆ１ 12/10\nＡ級予選/2R（7着）",
-        "松戸Ｆ１ 12/11\nＡ級一般/2R（-着）",
-        "ｰ",
+        "松戸Ｆ１ 12/11\nＡ級一般/2R（6着）",
+        "松戸Ｆ１ 12/12\nＡ級一般/2R（-着）",
         "ｰ",
         "ｰ",
         "ｰ"
@@ -476,7 +476,7 @@ const importedData = {
       "currentRace": [
         "名古Ｆ２ 12/10\nＡ級チ予選/2R（7着）",
         "名古Ｆ２ 12/11\nＡ級チ一般/1R（6着）",
-        "ｰ",
+        "名古Ｆ２ 12/12\nＡ級チ一般/1R（-着）",
         "ｰ",
         "ｰ",
         "ｰ"
@@ -621,8 +621,8 @@ const importedData = {
       "profileCurrentRank": "Ｌ級１班",
       "totalWins": 36,
       "currentRace": [
-        "前橋Ｆ２ 12/11\nＬ級ガ予１/6R（-着）",
-        "ｰ",
+        "前橋Ｆ２ 12/11\nＬ級ガ予１/6R（2着）",
+        "前橋Ｆ２ 12/12\nＬ級ガ予２/5R（-着）",
         "ｰ",
         "ｰ",
         "ｰ",
