@@ -1,5 +1,5 @@
 const importedData = {
-  "updatedAt": "2026/12/21 00:11:35",
+  "updatedAt": "2026/12/21 09:19:41",
   "players": [
     {
       "name": "三谷将太",
@@ -304,7 +304,7 @@ const importedData = {
       "kyuhanHistDate": "2024/01/01",
       "nextKyuhan": "Ｓ級２班",
       "profileCurrentRank": "Ｓ級２班",
-      "totalWins": 181,
+      "totalWins": 182,
       "currentRace": [
         "ｰ",
         "ｰ",
@@ -313,7 +313,7 @@ const importedData = {
         "ｰ",
         "ｰ"
       ],
-      "totalWinsNumeric": 181,
+      "totalWinsNumeric": 182,
       "failed": false
     },
     {
@@ -619,7 +619,7 @@ const importedData = {
       "kyuhanHistDate": "2015/05/01",
       "nextKyuhan": "Ｌ級１班",
       "profileCurrentRank": "Ｌ級１班",
-      "totalWins": 37,
+      "totalWins": 38,
       "currentRace": [
         "ｰ",
         "ｰ",
@@ -628,7 +628,7 @@ const importedData = {
         "ｰ",
         "ｰ"
       ],
-      "totalWinsNumeric": 37,
+      "totalWinsNumeric": 38,
       "failed": false
     },
     {
