@@ -1,5 +1,5 @@
 const importedData = {
-  "updatedAt": "2026/12/22 11:37:43",
+  "updatedAt": "2026/12/23 01:43:21",
   "players": [
     {
       "name": "三谷将太",
@@ -10,16 +10,16 @@ const importedData = {
       "kyuhanHistDate": "2023/01/01",
       "nextKyuhan": "Ｓ級１班",
       "profileCurrentRank": "Ｓ級１班",
-      "totalWins": 231,
+      "totalWins": 230,
       "currentRace": [
-        "川崎Ｇ３ 12/19\nＳ級一予選/6R（1着）",
-        "川崎Ｇ３ 12/20\nＳ級二予選/11R（2着）",
-        "川崎Ｇ３ 12/21\nＳ級準決勝/11R（5着）",
+        "ｰ",
+        "ｰ",
+        "ｰ",
         "ｰ",
         "ｰ",
         "ｰ"
       ],
-      "totalWinsNumeric": 231,
+      "totalWinsNumeric": 230,
       "failed": false
     },
     {
@@ -54,7 +54,7 @@ const importedData = {
       "profileCurrentRank": "Ｓ級１班",
       "totalWins": 348,
       "currentRace": [
-        "ｰ",
+        "玉野Ｆ１ 12/23\nＳ級予選/6R（-着）",
         "ｰ",
         "ｰ",
         "ｰ",
@@ -117,9 +117,9 @@ const importedData = {
       "profileCurrentRank": "Ｓ級２班",
       "totalWins": 334,
       "currentRace": [
-        "川崎Ｇ３ 12/19\nＳ級一予選/10R（9着）",
-        "川崎Ｇ３ 12/20\nＳ級選抜/4R（6着）",
-        "川崎Ｇ３ 12/21\nＳ級一般/1R（5着）",
+        "ｰ",
+        "ｰ",
+        "ｰ",
         "ｰ",
         "ｰ",
         "ｰ"
@@ -180,7 +180,7 @@ const importedData = {
       "profileCurrentRank": "Ｓ級２班",
       "totalWins": 209,
       "currentRace": [
-        "ｰ",
+        "玉野Ｆ１ 12/23\nＳ級予選/8R（-着）",
         "ｰ",
         "ｰ",
         "ｰ",
@@ -244,8 +244,8 @@ const importedData = {
       "totalWins": 210,
       "currentRace": [
         "奈良Ｆ２ 12/21\nＡ級初特選/9R（3着）",
-        "奈良Ｆ２ 12/22\nＡ級準決勝/7R（-着）",
-        "ｰ",
+        "奈良Ｆ２ 12/22\nＡ級準決勝/7R（2着）",
+        "奈良Ｆ２ 12/23\nＡ級決勝/9R（-着）",
         "ｰ",
         "ｰ",
         "ｰ"
@@ -371,7 +371,7 @@ const importedData = {
       "currentRace": [
         "熊本Ｆ１ 12/21\nＡ級予選/1R（7着）",
         "熊本Ｆ１ 12/22\nＡ級一般/1R（5着）",
-        "ｰ",
+        "熊本Ｆ１ 12/23\nＡ級一般/2R（-着）",
         "ｰ",
         "ｰ",
         "ｰ"
@@ -391,7 +391,7 @@ const importedData = {
       "totalWins": 106,
       "currentRace": [
         "奈良Ｆ２ 12/21\nＡ級チ予選/4R（6着）",
-        "奈良Ｆ２ 12/22\nＡ級チ一般/1R（-着）",
+        "奈良Ｆ２ 12/22\nＡ級チ一般/1R（欠場着）",
         "ｰ",
         "ｰ",
         "ｰ",
