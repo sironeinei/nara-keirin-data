@@ -1,5 +1,5 @@
 const importedData = {
-  "updatedAt": "2026/12/22 03:48:04",
+  "updatedAt": "2026/12/22 11:37:43",
   "players": [
     {
       "name": "三谷将太",
@@ -370,7 +370,7 @@ const importedData = {
       "totalWins": 207,
       "currentRace": [
         "熊本Ｆ１ 12/21\nＡ級予選/1R（7着）",
-        "熊本Ｆ１ 12/22\nＡ級一般/1R（-着）",
+        "熊本Ｆ１ 12/22\nＡ級一般/1R（5着）",
         "ｰ",
         "ｰ",
         "ｰ",
@@ -598,16 +598,16 @@ const importedData = {
       "kyuhanHistDate": "2024/01/01",
       "nextKyuhan": "Ａ級３班",
       "profileCurrentRank": "Ａ級３班",
-      "totalWins": 254,
+      "totalWins": 255,
       "currentRace": [
         "名古Ｆ２ 12/21\nＡ級チ予選/5R（5着）",
-        "名古Ｆ２ 12/22\nＡ級チ一般/3R（-着）",
-        "ｰ",
+        "名古Ｆ２ 12/22\nＡ級チ一般/3R（1着）",
+        "名古Ｆ２ 12/23\nＡ級チ選抜/4R（-着）",
         "ｰ",
         "ｰ",
         "ｰ"
       ],
-      "totalWinsNumeric": 254,
+      "totalWinsNumeric": 255,
       "failed": false
     },
     {
