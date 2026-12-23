@@ -1,5 +1,5 @@
 const importedData = {
-  "updatedAt": "2026/12/23 10:11:59",
+  "updatedAt": "2026/12/24 01:27:47",
   "players": [
     {
       "name": "三谷将太",
@@ -54,8 +54,8 @@ const importedData = {
       "profileCurrentRank": "Ｓ級１班",
       "totalWins": 348,
       "currentRace": [
-        "玉野Ｆ１ 12/23\nＳ級予選/6R（-着）",
-        "ｰ",
+        "玉野Ｆ１ 12/23\nＳ級予選/6R（2着）",
+        "玉野Ｆ１ 12/24\nＳ級準決勝/12R（-着）",
         "ｰ",
         "ｰ",
         "ｰ",
@@ -178,16 +178,16 @@ const importedData = {
       "kyuhanHistDate": "2025/07/01",
       "nextKyuhan": "Ｓ級２班",
       "profileCurrentRank": "Ｓ級２班",
-      "totalWins": 209,
+      "totalWins": 210,
       "currentRace": [
-        "玉野Ｆ１ 12/23\nＳ級予選/8R（-着）",
-        "ｰ",
+        "玉野Ｆ１ 12/23\nＳ級予選/8R（1着）",
+        "玉野Ｆ１ 12/24\nＳ級準決勝/11R（-着）",
         "ｰ",
         "ｰ",
         "ｰ",
         "ｰ"
       ],
-      "totalWinsNumeric": 209,
+      "totalWinsNumeric": 210,
       "failed": false
     },
     {
@@ -243,9 +243,9 @@ const importedData = {
       "profileCurrentRank": "Ａ級１班",
       "totalWins": 210,
       "currentRace": [
-        "奈良Ｆ２ 12/21\nＡ級初特選/9R（3着）",
-        "奈良Ｆ２ 12/22\nＡ級準決勝/7R（2着）",
-        "奈良Ｆ２ 12/23\nＡ級決勝/9R（-着）",
+        "ｰ",
+        "ｰ",
+        "ｰ",
         "ｰ",
         "ｰ",
         "ｰ"
@@ -369,9 +369,9 @@ const importedData = {
       "profileCurrentRank": "Ａ級２班",
       "totalWins": 207,
       "currentRace": [
-        "熊本Ｆ１ 12/21\nＡ級予選/1R（7着）",
-        "熊本Ｆ１ 12/22\nＡ級一般/1R（5着）",
-        "熊本Ｆ１ 12/23\nＡ級一般/2R（-着）",
+        "ｰ",
+        "ｰ",
+        "ｰ",
         "ｰ",
         "ｰ",
         "ｰ"
@@ -390,8 +390,8 @@ const importedData = {
       "profileCurrentRank": "Ａ級３班",
       "totalWins": 106,
       "currentRace": [
-        "奈良Ｆ２ 12/21\nＡ級チ予選/4R（6着）",
-        "奈良Ｆ２ 12/22\nＡ級チ一般/1R（欠場着）",
+        "ｰ",
+        "ｰ",
         "ｰ",
         "ｰ",
         "ｰ",
@@ -598,16 +598,16 @@ const importedData = {
       "kyuhanHistDate": "2024/01/01",
       "nextKyuhan": "Ａ級３班",
       "profileCurrentRank": "Ａ級３班",
-      "totalWins": 255,
+      "totalWins": 254,
       "currentRace": [
-        "名古Ｆ２ 12/21\nＡ級チ予選/5R（5着）",
-        "名古Ｆ２ 12/22\nＡ級チ一般/3R（1着）",
-        "名古Ｆ２ 12/23\nＡ級チ選抜/4R（-着）",
+        "ｰ",
+        "ｰ",
+        "ｰ",
         "ｰ",
         "ｰ",
         "ｰ"
       ],
-      "totalWinsNumeric": 255,
+      "totalWinsNumeric": 254,
       "failed": false
     },
     {
