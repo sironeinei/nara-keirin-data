@@ -1,5 +1,5 @@
 const importedData = {
-  "updatedAt": "2026/12/23 01:43:21",
+  "updatedAt": "2026/12/23 10:11:59",
   "players": [
     {
       "name": "三谷将太",
@@ -10,7 +10,7 @@ const importedData = {
       "kyuhanHistDate": "2023/01/01",
       "nextKyuhan": "Ｓ級１班",
       "profileCurrentRank": "Ｓ級１班",
-      "totalWins": 230,
+      "totalWins": 231,
       "currentRace": [
         "ｰ",
         "ｰ",
@@ -19,7 +19,7 @@ const importedData = {
         "ｰ",
         "ｰ"
       ],
-      "totalWinsNumeric": 230,
+      "totalWinsNumeric": 231,
       "failed": false
     },
     {
