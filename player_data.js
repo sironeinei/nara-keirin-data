@@ -1,5 +1,5 @@
 const importedData = {
-  "updatedAt": "2027/01/01 02:04:35",
+  "updatedAt": "2027/01/01 10:51:16",
   "players": [
     {
       "name": "三谷将太",
